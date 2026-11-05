@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **This repository has moved to [github.com/mapbiomas/user-toolkit](https://github.com/mapbiomas/user-toolkit).**
+> It is archived and no longer updated: the scripts and documentation below are out of date.
+> The toolkit itself is still opened in Google Earth Engine from `users/mapbiomas/user-toolkit`.
+>
+> **Este repositório mudou para [github.com/mapbiomas/user-toolkit](https://github.com/mapbiomas/user-toolkit).**
+> Ele está arquivado e não recebe mais atualizações: os scripts e a documentação abaixo estão desatualizados.
+> O toolkit continua sendo aberto no Google Earth Engine em `users/mapbiomas/user-toolkit`.
+
 <div class="fluid-row" id="header">
     <img src='./misc/mapbiomas-icon.png' height='150' width='auto' align='right'>
     <h1 class="title toc-ignore">MapBiomas User Toolkit</h1>
